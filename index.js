@@ -24,7 +24,7 @@ exports.handler = async (event) => {
       };
     }
 
-    const pollyParams = { Text: text, OutputFormat: "mp3", VoiceId: "Joanna" };
+    const pollyParams = { Text: text, OutputFormat: "mp3", VoiceId: "Matthew" };
     const synthesizeCommand = new SynthesizeSpeechCommand(pollyParams);
     const pollyResponse = await pollyClient.send(synthesizeCommand);
 
